@@ -1,0 +1,12 @@
+{
+  "project": "IZAMIK",
+  "token_name": "IZAMIK",
+  "symbol": "IZK",
+  "blockchain": "TON",
+  "standard": "Jetton",
+  "network": "testnet",
+  "total_supply": "100000000",
+  "decimals": 9,
+  "status": "development",
+  "real_money": false
+}
